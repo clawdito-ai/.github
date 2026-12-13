@@ -1,3 +1,5 @@
+**Español** · [English](README.en.md)
+
 # clawdito-ai/.github
 
 Repo de configuración de la organización Clawdito.

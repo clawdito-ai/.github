@@ -1,3 +1,5 @@
+**Español** · [English](TRADEMARK.md)
+
 # Uso de la marca Clawdito
 
 > **Estado: borrador.**

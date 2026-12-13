@@ -1,5 +1,5 @@
 name: Bug
-description: Algo no funciona como debería
+description: Algo no funciona / Something doesn't work
 title: "[Bug] "
 labels: ["bug"]
 body:
@@ -9,21 +9,21 @@ body:
   - type: input
     id: agente
     attributes:
-      label: Agente y versión
+      label: Agente y versión / Agent and version
       placeholder: "Ej.: Clara v0.3"
     validations:
       required: true
   - type: textarea
     id: que-paso
     attributes:
-      label: ¿Qué pasó?
+      label: ¿Qué pasó? / What happened?
     validations:
       required: true
   - type: textarea
     id: esperado
     attributes:
-      label: ¿Qué esperabas que pasara?
+      label: ¿Qué esperabas? / What did you expect?
   - type: textarea
     id: pasos
     attributes:
-      label: Pasos para reproducirlo
+      label: Pasos para reproducirlo / Steps to reproduce

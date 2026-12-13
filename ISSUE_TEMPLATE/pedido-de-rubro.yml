@@ -1,5 +1,5 @@
-name: Pedido de rubro
-description: Pedí un agente para un rubro que todavía no existe
+name: Pedido de rubro / Industry request
+description: Pedí un rubro que no existe / Request a missing industry
 title: "[Pedido] "
 labels: ["pedido-de-rubro"]
 body:
@@ -9,21 +9,21 @@ body:
   - type: input
     id: rubro
     attributes:
-      label: Rubro
+      label: Rubro / Industry
       placeholder: "Ej.: peluquerías, talleres mecánicos"
     validations:
       required: true
   - type: textarea
     id: problema
     attributes:
-      label: ¿Qué querés automatizar?
+      label: ¿Qué querés automatizar? / What do you want to automate?
       description: Contalo con tus palabras, sin términos técnicos.
     validations:
       required: true
   - type: dropdown
     id: rol
     attributes:
-      label: Sos…
+      label: Sos… / You are…
       options:
         - Dueño o empleado de un negocio del rubro
         - Implementador

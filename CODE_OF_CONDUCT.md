@@ -1,3 +1,5 @@
+**Español** · [English](CODE_OF_CONDUCT.en.md)
+
 # Código de conducta
 
 Clawdito reúne a personas técnicas y no técnicas, de distintos rubros y países. Para que funcione:

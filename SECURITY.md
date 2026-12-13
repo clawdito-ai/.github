@@ -1,3 +1,5 @@
+**Español** · [English](SECURITY.en.md)
+
 # Seguridad
 
 Los agentes de Clawdito manejan conversaciones y datos de negocios reales. Tomamos en serio los problemas de seguridad.

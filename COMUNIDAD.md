@@ -1,3 +1,5 @@
+**Español** · [English](COMMUNITY.md)
+
 # Reglas del ecosistema Clawdito
 
 > **Estado: borrador.** Este documento describe cómo queremos que funcione el ecosistema. Las secciones marcadas como *propuesta* todavía no están decididas y pueden cambiar.

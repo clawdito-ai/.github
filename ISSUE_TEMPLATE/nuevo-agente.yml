@@ -1,31 +1,31 @@
-name: Nuevo agente
-description: Proponé un agente nuevo para el ecosistema
+name: Nuevo agente / New agent
+description: Proponé un agente nuevo / Propose a new agent
 title: "[Nuevo agente] "
 labels: ["nuevo-agente"]
 body:
   - type: input
     id: rubro
     attributes:
-      label: Rubro
+      label: Rubro / Industry
       placeholder: "Ej.: veterinarias, gastronomía, inmobiliarias"
     validations:
       required: true
   - type: textarea
     id: que-hace
     attributes:
-      label: ¿Qué hace el agente?
+      label: ¿Qué hace el agente? / What does the agent do?
       description: Tareas concretas que resuelve.
     validations:
       required: true
   - type: input
     id: canales
     attributes:
-      label: Canales
+      label: Canales / Channels
       placeholder: "Ej.: WhatsApp, Telegram, web"
   - type: dropdown
     id: estado
     attributes:
-      label: Estado actual
+      label: Estado actual / Current status
       options:
         - Idea
         - En desarrollo
@@ -35,6 +35,6 @@ body:
   - type: checkboxes
     id: compromiso
     attributes:
-      label: Compromiso
+      label: Compromiso / Commitment
       options:
         - label: Me comprometo a mantener el agente como constructor de este rubro.

@@ -1,3 +1,5 @@
+**Español** · [English](CONTRIBUTING.en.md)
+
 # Cómo contribuir
 
 Gracias por sumarte. Esta guía aplica a todos los repos de `clawdito-ai` que no tengan una propia.
