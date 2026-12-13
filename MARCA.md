@@ -1,4 +1,4 @@
-**Español** · [English](TRADEMARK.md)
+[English](TRADEMARK.md) · **Español**
 
 # Uso de la marca Clawdito
 

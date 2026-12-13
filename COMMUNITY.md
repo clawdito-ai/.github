@@ -1,4 +1,4 @@
-[Español](COMUNIDAD.md) · **English**
+**English** · [Español](COMUNIDAD.md)
 
 # Clawdito ecosystem rules
 
@@ -71,4 +71,4 @@ Using the code and selling it will remain free, with or without these services.
 
 ## 9. Conduct
 
-See the [code of conduct](CODE_OF_CONDUCT.en.md).
+See the [code of conduct](CODE_OF_CONDUCT.md).

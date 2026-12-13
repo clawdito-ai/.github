@@ -1,0 +1,40 @@
+name: New agent / Nuevo agente
+description: Propose a new agent / Proponé un agente nuevo
+title: "[New agent] "
+labels: ["new-agent"]
+body:
+  - type: input
+    id: industry
+    attributes:
+      label: Industry / Rubro
+      placeholder: "e.g. vet clinics, food service, real estate / ej.: veterinarias, gastronomía"
+    validations:
+      required: true
+  - type: textarea
+    id: what-it-does
+    attributes:
+      label: What does the agent do? / ¿Qué hace el agente?
+      description: Concrete tasks it handles. / Tareas concretas que resuelve.
+    validations:
+      required: true
+  - type: input
+    id: channels
+    attributes:
+      label: Channels / Canales
+      placeholder: "e.g. WhatsApp, Telegram, web"
+  - type: dropdown
+    id: status
+    attributes:
+      label: Current status / Estado actual
+      options:
+        - Idea
+        - In development / En desarrollo
+        - Running in at least one business / Funcionando en al menos un negocio
+    validations:
+      required: true
+  - type: checkboxes
+    id: commitment
+    attributes:
+      label: Commitment / Compromiso
+      options:
+        - label: I commit to maintaining this agent as the industry's builder. / Me comprometo a mantener el agente como constructor de este rubro.

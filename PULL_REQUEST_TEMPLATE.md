@@ -1,13 +1,13 @@
-## Qué cambia
+## What changes / Qué cambia
 
-<!-- Describí el cambio y por qué. -->
+<!-- Describe the change and why. / Describí el cambio y por qué. -->
 
-## Cómo lo probaste
+## How you tested it / Cómo lo probaste
 
-<!-- Instalación, rubro, canal. -->
+<!-- Installation, industry, channel. / Instalación, rubro, canal. -->
 
 ## Checklist
 
-- [ ] No incluye credenciales ni datos de clientes.
-- [ ] Actualicé la documentación si cambia el comportamiento.
-- [ ] Lo probé en una instalación propia.
+- [ ] No credentials or customer data included. / No incluye credenciales ni datos de clientes.
+- [ ] Docs updated if behavior changes. / Actualicé la documentación si cambia el comportamiento.
+- [ ] Tested on my own installation. / Lo probé en una instalación propia.

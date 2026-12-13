@@ -1,29 +1,29 @@
 name: Bug
-description: Algo no funciona / Something doesn't work
+description: Something doesn't work / Algo no funciona
 title: "[Bug] "
 labels: ["bug"]
 body:
   - type: markdown
     attributes:
-      value: "No incluyas credenciales, teléfonos ni datos de clientes. Si es un problema de seguridad, no uses esta plantilla: ver SECURITY.md."
+      value: "Don't include credentials, phone numbers or customer data. For security issues, see SECURITY.md instead. / No incluyas credenciales, teléfonos ni datos de clientes. Si es un problema de seguridad, ver SECURITY.es.md."
   - type: input
-    id: agente
+    id: agent
     attributes:
-      label: Agente y versión / Agent and version
-      placeholder: "Ej.: Clara v0.3"
+      label: Agent and version / Agente y versión
+      placeholder: "e.g. Clara v0.3"
     validations:
       required: true
   - type: textarea
-    id: que-paso
+    id: what-happened
     attributes:
-      label: ¿Qué pasó? / What happened?
+      label: What happened? / ¿Qué pasó?
     validations:
       required: true
   - type: textarea
-    id: esperado
+    id: expected
     attributes:
-      label: ¿Qué esperabas? / What did you expect?
+      label: What did you expect? / ¿Qué esperabas?
   - type: textarea
-    id: pasos
+    id: steps
     attributes:
-      label: Pasos para reproducirlo / Steps to reproduce
+      label: Steps to reproduce / Pasos para reproducirlo

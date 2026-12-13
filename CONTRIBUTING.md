@@ -1,42 +1,42 @@
-**Español** · [English](CONTRIBUTING.en.md)
+**English** · [Español](CONTRIBUTING.es.md)
 
-# Cómo contribuir
+# How to contribute
 
-Gracias por sumarte. Esta guía aplica a todos los repos de `clawdito-ai` que no tengan una propia.
+Thanks for joining. This guide applies to every `clawdito-ai` repo that doesn't have its own.
 
-## Formas de aportar
+## Ways to contribute
 
-- **Reportar un problema:** abrí un issue con la plantilla *Bug*.
-- **Pedir un rubro:** usá la plantilla *Pedido de rubro*. Si ya existe un pedido parecido, sumá tu 👍 en vez de abrir otro.
-- **Mejorar un agente existente:** abrí un pull request en el repo de ese agente.
-- **Publicar un agente nuevo:** abrí un issue con la plantilla *Nuevo agente* para coordinar antes de empezar.
+- **Report a problem:** open an issue with the *Bug* template.
+- **Request an industry:** use the *Industry request* template. If a similar request exists, add a 👍 instead of opening a new one.
+- **Improve an existing agent:** open a pull request in that agent's repo.
+- **Publish a new agent:** open an issue with the *New agent* template to coordinate before you start.
 
 ## Pull requests
 
-1. Hacé un fork del repo y trabajá en una rama propia.
-2. Un PR por cambio. Explicá qué cambia y por qué.
-3. Si cambiás el comportamiento del agente, actualizá su documentación.
-4. Probá el cambio en una instalación propia antes de abrir el PR.
-5. El constructor del agente revisa y decide si se integra.
+1. Fork the repo and work on your own branch.
+2. One PR per change. Explain what changes and why.
+3. If you change the agent's behavior, update its documentation.
+4. Test the change on your own installation before opening the PR.
+5. The agent's builder reviews it and decides whether to merge.
 
-## Seguridad y datos
+## Security and data
 
-- **Nunca** subas credenciales, tokens, claves de API, números de teléfono ni datos de clientes. Usá `.env` (fuera de git) y dejá un `.env.example` con valores ficticios.
-- Si subiste un secreto por error, avisá enseguida y rotalo: borrarlo del último commit no alcanza, queda en el historial.
-- Para reportar una vulnerabilidad, ver [SECURITY.md](SECURITY.md).
+- **Never** commit credentials, tokens, API keys, phone numbers or customer data. Use `.env` (kept out of git) and provide a `.env.example` with dummy values.
+- If you committed a secret by mistake, report it right away and rotate it: removing it from the latest commit isn't enough, it stays in the history.
+- To report a vulnerability, see [SECURITY.md](SECURITY.md).
 
-## Publicar un agente nuevo
+## Publishing a new agent
 
-Un agente del ecosistema debería incluir:
+An ecosystem agent should include:
 
-- README con qué hace, para qué rubro y cómo se instala.
-- `.env.example` con todas las variables necesarias.
-- Archivos del workspace de OpenClaw (`AGENTS.md`, `SOUL.md`, `TOOLS.md`) y sus skills.
-- Licencia indicada en el repo.
-- Constructor responsable identificado.
+- A README explaining what it does, for which industry and how to install it.
+- A `.env.example` with every required variable.
+- OpenClaw workspace files (`AGENTS.md`, `SOUL.md`, `TOOLS.md`) and their skills.
+- A license stated in the repo.
+- An identified responsible builder.
 
-Una vez revisado, se suma al catálogo.
+Once reviewed, it is added to the catalog.
 
-## Idioma
+## Language
 
-Issues, documentación y código comentado en español. Los nombres de variables y funciones pueden ir en inglés.
+The ecosystem's main language is English; issues and PRs in Spanish are welcome too. Each agent's documentation should be available at least in English.

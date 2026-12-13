@@ -1,0 +1,31 @@
+name: Industry request / Pedido de rubro
+description: Request a missing industry / Pedí un rubro que no existe
+title: "[Request] "
+labels: ["industry-request"]
+body:
+  - type: markdown
+    attributes:
+      value: "Before opening, check whether a similar request exists and give it a 👍. / Antes de abrir, buscá si ya existe un pedido parecido y sumale un 👍."
+  - type: input
+    id: industry
+    attributes:
+      label: Industry / Rubro
+      placeholder: "e.g. hair salons, auto repair / ej.: peluquerías, talleres mecánicos"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What do you want to automate? / ¿Qué querés automatizar?
+      description: In your own words, no technical terms needed. / Con tus palabras, sin términos técnicos.
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: You are… / Sos…
+      options:
+        - Business owner or employee in this industry / Dueño o empleado de un negocio del rubro
+        - Implementer / Implementador
+        - Builder interested in developing it / Constructor interesado en desarrollarlo
+        - Other / Otro

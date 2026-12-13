@@ -1,4 +1,4 @@
-**Español** · [English](COMMUNITY.md)
+[English](COMMUNITY.md) · **Español**
 
 # Reglas del ecosistema Clawdito
 
@@ -71,4 +71,4 @@ Usar el código y comercializarlo seguirá siendo libre, con o sin estos servici
 
 ## 9. Convivencia
 
-Ver el [código de conducta](CODE_OF_CONDUCT.md).
+Ver el [código de conducta](CODE_OF_CONDUCT.es.md).

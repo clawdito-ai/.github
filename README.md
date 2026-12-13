@@ -1,11 +1,11 @@
-**Español** · [English](README.en.md)
+**English** · [Español](README.es.md)
 
 # clawdito-ai/.github
 
-Repo de configuración de la organización Clawdito.
+Configuration repo for the Clawdito organization.
 
-- `profile/README.md`: portada de la organización en GitHub.
-- `COMUNIDAD.md`: reglas del ecosistema (roles, licencia, soporte).
-- `MARCA.md`: uso del nombre y el logo.
-- `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`: aplican por defecto a todos los repos de la organización que no tengan los suyos.
-- `ISSUE_TEMPLATE/` y `PULL_REQUEST_TEMPLATE.md`: plantillas por defecto.
+- `profile/README.md` / `profile/README.es.md`: the organization's GitHub front page (English is shown by default; Spanish in `profile/README.es.md`).
+- `COMUNIDAD.md` / `COMMUNITY.md`: ecosystem rules (roles, license, support).
+- `MARCA.md` / `TRADEMARK.md`: name and logo usage.
+- `CONTRIBUTING`, `CODE_OF_CONDUCT`, `SECURITY`: apply by default to every repo in the organization that doesn't have its own.
+- `ISSUE_TEMPLATE/` and `PULL_REQUEST_TEMPLATE.md`: default templates.

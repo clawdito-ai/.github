@@ -1,38 +1,38 @@
-**Español** · [English](https://github.com/clawdito-ai/.github/blob/main/profile/README.en.md)
+**English** · [Español](https://github.com/clawdito-ai/.github/blob/main/profile/README.es.md)
 
 # Clawdito
 
-**Agentes de IA abiertos para negocios reales.**
+**Open AI agents for real businesses.**
 
-Clawdito es un ecosistema de agentes de IA de código abierto, construidos sobre [OpenClaw](https://github.com/openclaw/openclaw), pensados para negocios de Latinoamérica: turnos por WhatsApp, finanzas, gestión de campo y lo que la comunidad vaya sumando.
+Clawdito is an ecosystem of open-source AI agents built on [OpenClaw](https://github.com/openclaw/openclaw), designed for businesses in Latin America: WhatsApp appointment booking, finance, livestock management and whatever the community adds next.
 
-La idea es simple: **quien construye un agente lo publica, y cualquiera puede usarlo, mejorarlo o comercializarlo en su rubro y su zona.**
+The idea is simple: **whoever builds an agent publishes it, and anyone can use it, improve it or sell it in their own industry and region.**
 
-## Cómo funciona
+## How it works
 
-| Rol | Qué hace |
+| Role | What they do |
 |---|---|
-| **Constructor** | Crea y mantiene el agente de un rubro (dental, campo, gastronomía…). |
-| **Implementador** | Toma un agente publicado, lo instala y lo configura para negocios. Puede cobrar por ese trabajo. |
-| **Negocio** | Usa el agente. Lo levanta solo o contrata a un implementador. |
-| **Núcleo Clawdito** | Mantiene la base común, las reglas del ecosistema y la plataforma de hosting. |
+| **Builder** | Creates and maintains the agent for an industry (dental, farming, food service…). |
+| **Implementer** | Takes a published agent, installs it and configures it for businesses. Can charge for that work. |
+| **Business** | Uses the agent. Runs it on its own or hires an implementer. |
+| **Clawdito core** | Maintains the shared base, the ecosystem rules and the hosting platform. |
 
-Una misma persona puede tener más de un rol.
+One person can hold more than one role.
 
-## Agentes
+## Agents
 
-| Agente | Rubro | Estado | Repo |
+| Agent | Industry | Status | Repo |
 |---|---|---|---|
-| Clara | Odontología: turnos por WhatsApp | En producción (piloto) | Próximamente |
-| Finanzas | Finanzas personales y de negocio | Piloto | Próximamente |
-| Campo | Gestión ganadera | En desarrollo | Próximamente |
+| Clara | Dental: WhatsApp appointments | In production (pilot) | Coming soon |
+| Finance | Personal and business finance | Pilot | Coming soon |
+| Farm | Livestock management | In development | Coming soon |
 
-¿Tu rubro no está? [Pedilo acá](https://github.com/clawdito-ai/.github/issues/new?template=pedido-de-rubro.yml).
+Your industry isn't listed? [Request it here](https://github.com/clawdito-ai/.github/issues/new?template=industry-request.yml).
 
-## Sumarte
+## Join
 
-- Leé las [reglas del ecosistema](https://github.com/clawdito-ai/.github/blob/main/COMUNIDAD.md).
-- Para publicar un agente o aportar código: [CONTRIBUTING](https://github.com/clawdito-ai/.github/blob/main/CONTRIBUTING.md).
-- Uso del nombre y la marca: [MARCA](https://github.com/clawdito-ai/.github/blob/main/MARCA.md).
+- Read the [ecosystem rules](https://github.com/clawdito-ai/.github/blob/main/COMMUNITY.md).
+- To publish an agent or contribute code: [CONTRIBUTING](https://github.com/clawdito-ai/.github/blob/main/CONTRIBUTING.md).
+- Name and brand usage: [TRADEMARK](https://github.com/clawdito-ai/.github/blob/main/TRADEMARK.md).
 
-Sitio: [clawdito.ai](https://clawdito.ai)
+Website: [clawdito.ai](https://clawdito.ai)

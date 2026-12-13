@@ -1,5 +1,5 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Reglas del ecosistema
-    url: https://github.com/clawdito-ai/.github/blob/main/COMUNIDAD.md
-    about: Cómo funciona Clawdito / How Clawdito works (COMMUNITY.md).
+  - name: Ecosystem rules / Reglas del ecosistema
+    url: https://github.com/clawdito-ai/.github/blob/main/COMMUNITY.md
+    about: How Clawdito works / Cómo funciona Clawdito.

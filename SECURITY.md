@@ -1,20 +1,20 @@
-**Español** · [English](SECURITY.en.md)
+**English** · [Español](SECURITY.es.md)
 
-# Seguridad
+# Security
 
-Los agentes de Clawdito manejan conversaciones y datos de negocios reales. Tomamos en serio los problemas de seguridad.
+Clawdito agents handle conversations and data from real businesses. We take security issues seriously.
 
-## Reportar una vulnerabilidad
+## Reporting a vulnerability
 
-**No abras un issue público.** Usá la opción *Report a vulnerability* de la pestaña *Security* del repo afectado (reporte privado de GitHub).
+**Don't open a public issue.** Use the *Report a vulnerability* option in the *Security* tab of the affected repo (GitHub private reporting).
 
-Incluí:
-- Repo y versión afectados.
-- Cómo reproducir el problema.
-- Qué impacto puede tener.
+Include:
+- Affected repo and version.
+- How to reproduce the problem.
+- What impact it may have.
 
-## Buenas prácticas para quien implementa
+## Good practices for implementers
 
-- Mantené tus credenciales fuera de git.
-- Cada negocio con su propia instalación y sus propias credenciales.
-- Actualizá los agentes y OpenClaw cuando haya versiones nuevas.
+- Keep your credentials out of git.
+- Each business gets its own installation and its own credentials.
+- Update agents and OpenClaw when new versions are released.

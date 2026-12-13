@@ -1,4 +1,4 @@
-[Español](MARCA.md) · **English**
+**English** · [Español](MARCA.md)
 
 # Clawdito brand usage
 

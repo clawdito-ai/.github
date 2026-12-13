@@ -1,15 +1,15 @@
-**Español** · [English](CODE_OF_CONDUCT.en.md)
+**English** · [Español](CODE_OF_CONDUCT.es.md)
 
-# Código de conducta
+# Code of conduct
 
-Clawdito reúne a personas técnicas y no técnicas, de distintos rubros y países. Para que funcione:
+Clawdito brings together technical and non-technical people from different industries and countries. For it to work:
 
-- **Respeto.** Se discuten ideas, no personas. No se toleran insultos, acoso ni discriminación.
-- **Paciencia con quien empieza.** Una pregunta básica merece una respuesta clara, no burla.
-- **Honestidad comercial.** No prometas lo que no podés cumplir ni te presentes como algo que no sos.
-- **Sin spam.** La promoción de servicios va en los espacios destinados a eso.
-- **Privacidad.** No publiques datos de clientes, pacientes ni terceros.
+- **Respect.** Discuss ideas, not people. Insults, harassment and discrimination are not tolerated.
+- **Patience with newcomers.** A basic question deserves a clear answer, not mockery.
+- **Commercial honesty.** Don't promise what you can't deliver or present yourself as something you're not.
+- **No spam.** Service promotion goes in the spaces meant for it.
+- **Privacy.** Don't publish data about customers, patients or third parties.
 
-Quien no respete estas reglas puede ser advertido, bloqueado o expulsado de los espacios de la comunidad.
+Anyone who breaks these rules may be warned, blocked or removed from community spaces.
 
-Para reportar una situación, abrí un issue o escribí a los mantenedores de la organización.
+To report a situation, open an issue or contact the organization's maintainers.
