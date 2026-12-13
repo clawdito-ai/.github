@@ -1,0 +1,31 @@
+name: Pedido de rubro
+description: Pedí un agente para un rubro que todavía no existe
+title: "[Pedido] "
+labels: ["pedido-de-rubro"]
+body:
+  - type: markdown
+    attributes:
+      value: Antes de abrir, buscá si ya existe un pedido parecido y sumale un 👍.
+  - type: input
+    id: rubro
+    attributes:
+      label: Rubro
+      placeholder: "Ej.: peluquerías, talleres mecánicos"
+    validations:
+      required: true
+  - type: textarea
+    id: problema
+    attributes:
+      label: ¿Qué querés automatizar?
+      description: Contalo con tus palabras, sin términos técnicos.
+    validations:
+      required: true
+  - type: dropdown
+    id: rol
+    attributes:
+      label: Sos…
+      options:
+        - Dueño o empleado de un negocio del rubro
+        - Implementador
+        - Constructor interesado en desarrollarlo
+        - Otro

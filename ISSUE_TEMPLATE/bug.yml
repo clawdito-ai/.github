@@ -1,0 +1,29 @@
+name: Bug
+description: Algo no funciona como debería
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "No incluyas credenciales, teléfonos ni datos de clientes. Si es un problema de seguridad, no uses esta plantilla: ver SECURITY.md."
+  - type: input
+    id: agente
+    attributes:
+      label: Agente y versión
+      placeholder: "Ej.: Clara v0.3"
+    validations:
+      required: true
+  - type: textarea
+    id: que-paso
+    attributes:
+      label: ¿Qué pasó?
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: ¿Qué esperabas que pasara?
+  - type: textarea
+    id: pasos
+    attributes:
+      label: Pasos para reproducirlo
